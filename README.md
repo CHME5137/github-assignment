@@ -78,6 +78,7 @@ Karuturi  | Mohanbalaji | karuturi.mo | [MohanBalaji007](https://github.com/Moha
 Languet   | Joshua     | languet.j  | [languenni](https://github.com/languenni) | ![languenni](https://github.com/languenni.png?size=40)
 Libby | Mitchell | libby.mi   | [mitchellmlibby](https://github.com/mitchellmlibby) | ![mitchellmlibby](https://github.com/mitchellmlibby.png?size=40)
 Licklider | Conor      | licklider.c | [Clicks2027](https://github.com/Clicks2027) | ![Clicks2027](https://github.com/Clicks2027.png?size=40)
+Mishra | Shauryya Pratap | mishra.shau | [Letsseehowsoftwaredevelopmentgoes](https://github.com/Letsseehowsoftwaredevelopmentgoes) | ![Letsseehowsoftwaredevelopmentgoes](https://github.com/Letsseehowsoftwaredevelopmentgoes.png?size=40)
 Pavanasam Mohanavel | Nitya Ganesh | pavanasammohanavel.n | [NityaGanesh33](https://github.com/NityaGanesh33) | ![NityaGanesh33](https://github.com/NityaGanesh33.png?size=40)
 Pothier  | Christina  | pothier.c   | [cpoth](https://github.com/cpoth) | ![cpoth](https://github.com/cpoth.png?size=40)
 Preston-Werner | Tom   | preston-werner.t | [mojombo](https://github.com/mojombo) | ![mojombo](https://github.com/mojombo.png?size=40)
